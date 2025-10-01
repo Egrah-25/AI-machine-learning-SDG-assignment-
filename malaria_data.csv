@@ -1,0 +1,17 @@
+Dataset sample:
+   Fever  Headache  Nausea  Fatigue  Malaria
+0     39         1       0        0        0
+1     40         1       1        0        0
+2     38         1       0        0        0
+3     40         0       0        0        0
+4     40         0       1        0        1
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.48      0.60      0.53        20
+           1       0.47      0.35      0.40        20
+
+    accuracy                           0.47        40
+   macro avg       0.47      0.47      0.47        40
+weighted avg       0.47      0.47      0.47        40
+                
