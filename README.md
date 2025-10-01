@@ -7,12 +7,16 @@ By applying **supervised machine learning (Decision Tree Classifier)**, we can p
 ---
 #Repository structure 
 AI-for-SDG-Assignment/
-│
 ├── README.md
+
 ├── malaria_predict.py
+
 ├── notebook.ipynb
+
 ├── data/malaria_data.csv
+
 ├── results/confusion_matrix.png
+
 ├── results/feature_importance.png
 
 ## Objectives
