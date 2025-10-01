@@ -5,6 +5,15 @@ This project addresses **UN SDG 3: Good Health and Well-being**, focusing on pre
 By applying **supervised machine learning (Decision Tree Classifier)**, we can predict areas with high vs. low malaria risk and support health organizations in planning preventive interventions.
 
 ---
+#Repository structure 
+AI-for-SDG-Assignment/
+│
+├── README.md
+├── malaria_predict.py
+├── notebook.ipynb
+├── data/malaria_data.csv
+├── results/confusion_matrix.png
+├── results/feature_importance.png
 
 ## Objectives
 - Use machine learning to analyze environmental and health data.
