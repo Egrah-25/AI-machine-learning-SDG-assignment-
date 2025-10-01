@@ -53,7 +53,7 @@ By applying **supervised machine learning (Decision Tree Classifier)**, we can p
 ## How to Run
 ```bash
 # Clone repo
-
+https://github.com/Egrah-25/AI-machine-learning-SDG-assignment-.git
 
 # Install dependencies
 pip install -r requirements.txt
